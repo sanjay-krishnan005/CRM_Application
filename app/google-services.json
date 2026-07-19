@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "492502126776",
+    "project_id": "sortyxcrm-a6843",
+    "storage_bucket": "sortyxcrm-a6843.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:492502126776:android:9c178e1016e4355cdb244d",
+        "android_client_info": {
+          "package_name": "com.sortyx.crm"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtUeaaQkyyB0VqFbC_h3Z-vYNmiWho9IM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
